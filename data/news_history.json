@@ -1,5 +1,19 @@
 [
  {
+  "id": "e72ac7310ea3:11604",
+  "pid": "11604",
+  "name": "Brock Bowers",
+  "date": "2026-11-29T04:54:20+00:00",
+  "headline": "Is Brock Bowers playing tonight? Injury update for Raiders TE",
+  "link": "https://sports.yahoo.com/nfl/articles/brock-bowers-playing-tonight-injury-045420645.html",
+  "source": "Yahoo Sports",
+  "pct": -20,
+  "status": "OUT",
+  "weeksOut": 1,
+  "note": "Ankle injury, missed Week 12",
+  "method": "ai"
+ },
+ {
   "id": "9c30cac98606:6806",
   "pid": "6806",
   "name": "J.K. Dobbins",
@@ -781,6 +795,20 @@
   "status": null,
   "weeksOut": null,
   "note": "Backup QB for ATL gains starting opportunity after Tua's release",
+  "method": "ai"
+ },
+ {
+  "id": "da526ad7a8db:6794",
+  "pid": "6794",
+  "name": "Justin Jefferson",
+  "date": "2026-11-28T18:23:04+00:00",
+  "headline": "NFL week 12 anytime TD best bets: Justin Jefferson is due for a trip to the end zone",
+  "link": "https://www.cbssports.com/nfl/news/nfl-week-12-anytime-td-best-bets-justin-jefferson/",
+  "source": "CBS Sports",
+  "pct": 15,
+  "status": null,
+  "weeksOut": null,
+  "note": "Projected bounce\u2011back TD scorer boosts value",
   "method": "ai"
  },
  {
@@ -41675,62 +41703,6 @@
   "status": null,
   "weeksOut": null,
   "note": "Trade rumors dead, stays with Titans",
-  "method": "ai"
- },
- {
-  "id": "d59aa7870c89:6813",
-  "pid": "6813",
-  "name": "Jonathan Taylor",
-  "date": "2026-11-08T05:42:00+00:00",
-  "headline": "Jonathan Taylor: Staying in trade buzz",
-  "link": "https://www.rotowire.com//football/player/jonathan-taylor-14455",
-  "source": "RotoWire",
-  "pct": 0,
-  "status": null,
-  "weeksOut": null,
-  "note": "Trade talks continue, no move",
-  "method": "ai"
- },
- {
-  "id": "b8780bd0a0e6:6797",
-  "pid": "6797",
-  "name": "Justin Herbert",
-  "date": "2026-11-08T05:14:00+00:00",
-  "headline": "Justin Herbert: Sustains finger injury in loss",
-  "link": "https://www.rotowire.com//football/player/justin-herbert-14446",
-  "source": "RotoWire",
-  "pct": -10,
-  "status": "IR",
-  "weeksOut": null,
-  "note": "Finger injury reduces availability and upside",
-  "method": "ai"
- },
- {
-  "id": "6967c75e1af9:11579",
-  "pid": "11579",
-  "name": "Audric Estime",
-  "date": "2026-11-08T05:09:00+00:00",
-  "headline": "Audric Estime: Makes splash in New Orleans debut",
-  "link": "https://www.rotowire.com//football/player/audric-estime-17788",
-  "source": "RotoWire",
-  "pct": 10,
-  "status": null,
-  "weeksOut": null,
-  "note": "Strong debut with 72 rushing yards and a TD boosts role",
-  "method": "ai"
- },
- {
-  "id": "f2a37dbfb144:12545",
-  "pid": "12545",
-  "name": "Tyler Shough",
-  "date": "2026-11-08T05:03:00+00:00",
-  "headline": "Tyler Shough: Does just enough in OT win",
-  "link": "https://www.rotowire.com//football/player/tyler-shough-17037",
-  "source": "RotoWire",
-  "pct": 5,
-  "status": null,
-  "weeksOut": null,
-  "note": "Solid performance in OT win may increase confidence and snaps",
   "method": "ai"
  }
 ]
