@@ -1,5 +1,33 @@
 [
  {
+  "id": "9c30cac98606:6806",
+  "pid": "6806",
+  "name": "J.K. Dobbins",
+  "date": "2026-11-29T01:47:55+00:00",
+  "headline": "Broncos have lifted the suspension of RB JK Dobbins and waived RB Cody Schrader",
+  "link": "https://sports.yahoo.com/nfl/articles/broncos-lifted-suspension-rb-jk-014755753.html",
+  "source": "Yahoo Sports",
+  "pct": 10,
+  "status": null,
+  "weeksOut": null,
+  "note": "Suspension lifted, returns to active roster",
+  "method": "ai"
+ },
+ {
+  "id": "1b035c272656:5859",
+  "pid": "5859",
+  "name": "A.J. Brown",
+  "date": "2026-11-29T01:01:14+00:00",
+  "headline": "What Alijah Vera-Tucker activation, placing A.J. Brown on IR means for the Patriots",
+  "link": "https://sports.yahoo.com/nfl/articles/alijah-vera-tucker-activation-placing-010114382.html",
+  "source": "Yahoo Sports",
+  "pct": -30,
+  "status": "IR",
+  "weeksOut": 99,
+  "note": "Placed on IR, out for season",
+  "method": "ai"
+ },
+ {
   "id": "68e3d502fefb:5859",
   "pid": "5859",
   "name": "A.J. Brown",
@@ -41703,20 +41731,6 @@
   "status": null,
   "weeksOut": null,
   "note": "Solid performance in OT win may increase confidence and snaps",
-  "method": "ai"
- },
- {
-  "id": "48675f1c9038:7547",
-  "pid": "7547",
-  "name": "Amon-Ra St. Brown",
-  "date": "2026-11-08T03:09:00+00:00",
-  "headline": "Amon-Ra St. Brown: In line to play Sunday",
-  "link": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
-  "source": "RotoWire",
-  "pct": 0,
-  "status": null,
-  "weeksOut": null,
-  "note": "Cleared to play despite rib issue; no change in value",
   "method": "ai"
  }
 ]
